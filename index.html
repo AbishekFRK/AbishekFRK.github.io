@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abishek F | GIS and Geospatial Software Engineer</title>
+<meta name="description" content="Portfolio of Abishek F, a GIS and geospatial software engineer based in Bengaluru. Web GIS, drone and mission-planning tools, satellite-imagery analysis and full-stack products.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#3fb6a8;--accent2:#e3a64a}
+@media (prefers-color-scheme:light){:root{--bg:#f6f8fa;--card:#fff;--line:#d0d7de;--text:#1f2328;--muted:#59636e;--accent:#0b7d70;--accent2:#9a6700}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{padding:64px 0 32px}
+.eyebrow{color:var(--accent2);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:600}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:.3em 0}
+.lead{color:var(--muted);max-width:640px;font-size:1.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.meta li{border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.9rem;color:var(--muted)}
+.cta{display:inline-block;margin-top:24px;padding:10px 20px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.cta.alt{background:transparent;border:1px solid var(--line);color:var(--text);margin-left:8px}
+section{padding:36px 0}
+h2{font-size:1.5rem;margin:0 0 20px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.box h3{margin:0 0 6px;font-size:1rem;color:var(--accent2)}
+.box p{margin:0;color:var(--muted);font-size:.95rem}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:20px}
+.proj:nth-child(even) img{order:2}
+.proj img{width:100%;border-radius:8px;border:1px solid var(--line);max-height:320px;object-fit:cover;object-position:top}
+.proj h3{margin:0 0 4px;font-size:1.3rem}
+.tag{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin:0 6px 8px 0}
+.proj p{margin:.4em 0;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:.9rem}
+@media (max-width:700px){.proj{grid-template-columns:1fr}.proj:nth-child(even) img{order:0}header{padding-top:40px}.cta.alt{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Portfolio</div>
+  <h1>Abishek F</h1>
+  <p class="lead">GIS and geospatial software engineer. I build web GIS, drone and mission-planning tools, satellite-imagery analysis and the full-stack products around them.</p>
+  <ul class="meta">
+    <li>Based in Bengaluru</li>
+    <li>From Chengalpattu, Tamil Nadu</li>
+    <li>Open to roles in Bengaluru or Chennai</li>
+  </ul>
+  <a class="cta" href="https://www.linkedin.com/in/abishek-f-151708222">Connect on LinkedIn</a>
+  <a class="cta alt" href="https://github.com/AbishekFRK">GitHub</a>
+</header>
+
+<section>
+  <h2>What I work with</h2>
+  <div class="skills">
+    <div class="box"><h3>Geospatial</h3><p>OpenLayers, CesiumJS, MapLibre, Leaflet, deck.gl, PostGIS, GDAL and rasterio, OGC services (WMS, WFS, WMTS), satellite and drone imagery, terrain and elevation analysis.</p></div>
+    <div class="box"><h3>Frontend</h3><p>TypeScript, React, Next.js, Angular, Vite.</p></div>
+    <div class="box"><h3>Backend</h3><p>Python (FastAPI), Java (Spring Boot), Node.js (Express), Rust, PostgreSQL.</p></div>
+    <div class="box"><h3>Platform</h3><p>Docker, Nx monorepos, offline-first and air-gapped deployments.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <article class="proj">
+    <img src="img/bidahead.png" alt="BidAhead dashboard" loading="lazy">
+    <div>
+      <h3>BidAhead</h3>
+      <span class="tag">Product</span><span class="tag">Tender intelligence</span>
+      <p>Helps businesses find and prioritise the government tenders worth bidding on. Pick your business areas, get relevant tenders scored and tracked, and keep a record of every bid decision.</p>
+      <p><a href="https://github.com/AbishekFRK/bidahead-showcase">Read more</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <img src="img/indilearn.png" alt="IndiLearn manager dashboard" loading="lazy">
+    <div>
+      <h3>IndiLearn</h3>
+      <span class="tag">Product</span><span class="tag">Training</span>
+      <p>Adaptive training that shows who is ready for real project work, based on evidence rather than time spent. Managers see readiness person by person.</p>
+      <p><a href="https://github.com/AbishekFRK/indilearn-showcase">Read more</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <img src="img/paargis.png" alt="PaarGIS concept illustration" loading="lazy">
+    <div>
+      <h3>PaarGIS</h3>
+      <span class="tag">Platform</span><span class="tag">Situational awareness</span>
+      <p>A map-based situational awareness platform designed to keep working when the internet doesn't. Maps in 2D and 3D, live tracks and planning in one interface.</p>
+      <p class="note">The image is a concept illustration, not the live product.</p>
+      <p><a href="https://github.com/AbishekFRK/paargis-showcase">Read more</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <img src="img/kshetra.png" alt="KSHETRA land cover map" loading="lazy">
+    <div>
+      <h3>KSHETRA</h3>
+      <span class="tag">Research</span><span class="tag">Geospatial ML</span>
+      <p>Turns aerial and satellite imagery into land-use maps and shows what changed between two dates, including changes in terrain height.</p>
+      <p><a href="https://github.com/AbishekFRK/kshetra-showcase">Read more</a></p>
+    </div>
+  </article>
+
+  <article class="proj">
+    <img src="img/stark.png" alt="S.T.A.R.K home screen" loading="lazy">
+    <div>
+      <h3>S.T.A.R.K</h3>
+      <span class="tag">Personal project</span><span class="tag">Mobile</span>
+      <p>A private personal assistant that brings money, health goals and the day's plan into one place, in a heads-up-display style. Inspired by a lifelong love of Iron Man.</p>
+      <p><a href="https://github.com/AbishekFRK/stark-showcase">Read more</a></p>
+    </div>
+  </article>
+
+  <p class="note">These pages describe what each project does. The products and their source code are proprietary and are not published.</p>
+</section>
+
+<footer>
+  <p>Interested in working together? Message me on <a href="https://www.linkedin.com/in/abishek-f-151708222">LinkedIn</a>.</p>
+  <p>&copy; Abishek F. All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>
